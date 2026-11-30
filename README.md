@@ -1,7 +1,6 @@
 # Projeto de ciência de dados
 
-Este projeto analisa dados sintéticos de hotéis com notebooks de exploração,
-estatística, modelagem de banco de dados e visualização.
+Este projeto analisa dados sintéticos de hotéis com notebooks de exploração, estatística, modelagem de banco de dados e visualização.
 
 ## Estrutura
 
@@ -12,5 +11,4 @@ estatística, modelagem de banco de dados e visualização.
 - `diario_de_campo/`: registros e reflexões do projeto.
 - `relatorio_executivo/`: relatório executivo em Markdown e PDF.
 
-O diretório `.venv/`, as capturas de tela e o guia completo são arquivos locais
-e não fazem parte do repositório.
+O diretório `.venv/`, as capturas de tela e o guia completo são arquivos locais e não fazem parte do repositório.
